@@ -1,4 +1,20 @@
-# Impulso_rededuca_g2_api
+# RedEduca — API
+
+API de **RedEduca**, la plataforma escolar que conecta a la escuela, los docentes y las familias.
+Proyecto real de mis prácticas profesionales en **Red Impulso**, como alumno del **IES Nº 6 de Perico, Jujuy, Argentina** (2026).
+
+- 🌐 **App web (con capturas y mi rol en el proyecto):** [2sebita11/rededuca-web](https://github.com/2sebita11/rededuca-web)
+- 🔗 **Demo en vivo:** https://impulso-rededuca-g2-app.vercel.app
+
+Hecha principalmente por mi compañera **Alicia**, con participación mía: asistencia, notas, comunicados, notificaciones, tablero, **alertas tempranas** de alumnos en riesgo y las notas detalladas que usa el boletín en PDF.
+
+**Tecnologías:** NestJS · TypeScript · Supabase (PostgreSQL y autenticación) · Vitest · GitHub Actions · Render
+
+Repositorio original: [red-impulso/impulso_rededuca_g2_api](https://github.com/red-impulso/impulso_rededuca_g2_api).
+
+---
+
+# Guía técnica
 
 API (NestJS) de RedEduca, el "cerebro" del proyecto. Por ahora expone un endpoint de salud para comprobar que todo funciona.
 

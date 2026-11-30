@@ -1,8 +1,9 @@
 name: Migrate
 
+# En esta copia se corre a mano (Actions → Migrate → Run workflow),
+# porque necesita el secreto SUPABASE_DB_URL de la base de datos.
 on:
-  push:
-    branches: [main]
+  workflow_dispatch:
 
 jobs:
   migrate:
